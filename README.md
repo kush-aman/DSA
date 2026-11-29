@@ -243,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/kush-aman/DSA/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/kush-aman/DSA/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/kush-aman/DSA/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/kush-aman/DSA/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/kush-aman/DSA/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/kush-aman/DSA/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/kush-aman/DSA/tree/master/0090-subsets-ii) |
@@ -320,6 +321,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0016-3sum-closest](https://github.com/kush-aman/DSA/tree/master/0016-3sum-closest) |
 | [0047-permutations-ii](https://github.com/kush-aman/DSA/tree/master/0047-permutations-ii) |
+| [0049-group-anagrams](https://github.com/kush-aman/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/kush-aman/DSA/tree/master/0242-valid-anagram) |
 | [0628-maximum-product-of-three-numbers](https://github.com/kush-aman/DSA/tree/master/0628-maximum-product-of-three-numbers) |
 | [0905-sort-array-by-parity](https://github.com/kush-aman/DSA/tree/master/0905-sort-array-by-parity) |
@@ -334,6 +336,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/kush-aman/DSA/tree/master/0037-sudoku-solver) |
+| [0049-group-anagrams](https://github.com/kush-aman/DSA/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/kush-aman/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/kush-aman/DSA/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/kush-aman/DSA/tree/master/0141-linked-list-cycle) |
@@ -362,6 +365,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/kush-aman/DSA/tree/master/0049-group-anagrams) |
 | [0131-palindrome-partitioning](https://github.com/kush-aman/DSA/tree/master/0131-palindrome-partitioning) |
 | [0205-isomorphic-strings](https://github.com/kush-aman/DSA/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/kush-aman/DSA/tree/master/0242-valid-anagram) |
