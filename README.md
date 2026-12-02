@@ -371,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/kush-aman/DSA/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/kush-aman/DSA/tree/master/0257-binary-tree-paths) |
 | [0449-serialize-and-deserialize-bst](https://github.com/kush-aman/DSA/tree/master/0449-serialize-and-deserialize-bst) |
+| [0551-student-attendance-record-i](https://github.com/kush-aman/DSA/tree/master/0551-student-attendance-record-i) |
 | [0657-robot-return-to-origin](https://github.com/kush-aman/DSA/tree/master/0657-robot-return-to-origin) |
 | [0953-verifying-an-alien-dictionary](https://github.com/kush-aman/DSA/tree/master/0953-verifying-an-alien-dictionary) |
 | [1108-defanging-an-ip-address](https://github.com/kush-aman/DSA/tree/master/1108-defanging-an-ip-address) |
