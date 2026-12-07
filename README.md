@@ -375,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0449-serialize-and-deserialize-bst](https://github.com/kush-aman/DSA/tree/master/0449-serialize-and-deserialize-bst) |
 | [0551-student-attendance-record-i](https://github.com/kush-aman/DSA/tree/master/0551-student-attendance-record-i) |
 | [0657-robot-return-to-origin](https://github.com/kush-aman/DSA/tree/master/0657-robot-return-to-origin) |
+| [0830-positions-of-large-groups](https://github.com/kush-aman/DSA/tree/master/0830-positions-of-large-groups) |
 | [0917-reverse-only-letters](https://github.com/kush-aman/DSA/tree/master/0917-reverse-only-letters) |
 | [0953-verifying-an-alien-dictionary](https://github.com/kush-aman/DSA/tree/master/0953-verifying-an-alien-dictionary) |
 | [1108-defanging-an-ip-address](https://github.com/kush-aman/DSA/tree/master/1108-defanging-an-ip-address) |
