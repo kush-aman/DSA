@@ -278,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1232-check-if-it-is-a-straight-line](https://github.com/kush-aman/DSA/tree/master/1232-check-if-it-is-a-straight-line) |
 | [1252-cells-with-odd-values-in-a-matrix](https://github.com/kush-aman/DSA/tree/master/1252-cells-with-odd-values-in-a-matrix) |
 | [1254-number-of-closed-islands](https://github.com/kush-aman/DSA/tree/master/1254-number-of-closed-islands) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/kush-aman/DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kush-aman/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1389-create-target-array-in-the-given-order](https://github.com/kush-aman/DSA/tree/master/1389-create-target-array-in-the-given-order) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/kush-aman/DSA/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0999-available-captures-for-rook](https://github.com/kush-aman/DSA/tree/master/0999-available-captures-for-rook) |
 | [1020-number-of-enclaves](https://github.com/kush-aman/DSA/tree/master/1020-number-of-enclaves) |
 | [1254-number-of-closed-islands](https://github.com/kush-aman/DSA/tree/master/1254-number-of-closed-islands) |
+| [1380-lucky-numbers-in-a-matrix](https://github.com/kush-aman/DSA/tree/master/1380-lucky-numbers-in-a-matrix) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/kush-aman/DSA/tree/master/2022-convert-1d-array-into-2d-array) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kush-aman/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## String
