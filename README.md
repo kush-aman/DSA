@@ -359,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0953-verifying-an-alien-dictionary](https://github.com/kush-aman/DSA/tree/master/0953-verifying-an-alien-dictionary) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/kush-aman/DSA/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/kush-aman/DSA/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
+| [1496-path-crossing](https://github.com/kush-aman/DSA/tree/master/1496-path-crossing) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/kush-aman/DSA/tree/master/1624-largest-substring-between-two-equal-characters) |
 | [2295-replace-elements-in-an-array](https://github.com/kush-aman/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2351-first-letter-to-appear-twice](https://github.com/kush-aman/DSA/tree/master/2351-first-letter-to-appear-twice) |
@@ -394,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0953-verifying-an-alien-dictionary](https://github.com/kush-aman/DSA/tree/master/0953-verifying-an-alien-dictionary) |
 | [1108-defanging-an-ip-address](https://github.com/kush-aman/DSA/tree/master/1108-defanging-an-ip-address) |
 | [1446-consecutive-characters](https://github.com/kush-aman/DSA/tree/master/1446-consecutive-characters) |
+| [1496-path-crossing](https://github.com/kush-aman/DSA/tree/master/1496-path-crossing) |
 | [1528-shuffle-string](https://github.com/kush-aman/DSA/tree/master/1528-shuffle-string) |
 | [1576-replace-all-s-to-avoid-consecutive-repeating-characters](https://github.com/kush-aman/DSA/tree/master/1576-replace-all-s-to-avoid-consecutive-repeating-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/kush-aman/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
