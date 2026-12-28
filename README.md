@@ -302,6 +302,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kush-aman/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/kush-aman/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/kush-aman/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3978-unique-middle-element](https://github.com/kush-aman/DSA/tree/master/3978-unique-middle-element) |
 ## Backtracking
 |  |
 | ------- |
@@ -640,6 +641,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/kush-aman/DSA/tree/master/2351-first-letter-to-appear-twice) |
 | [2833-furthest-point-from-origin](https://github.com/kush-aman/DSA/tree/master/2833-furthest-point-from-origin) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/kush-aman/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3978-unique-middle-element](https://github.com/kush-aman/DSA/tree/master/3978-unique-middle-element) |
 ## Directed Acyclic Graph
 |  |
 | ------- |
