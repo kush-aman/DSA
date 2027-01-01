@@ -487,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kush-aman/DSA/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0222-count-complete-tree-nodes](https://github.com/kush-aman/DSA/tree/master/0222-count-complete-tree-nodes) |
+| [0278-first-bad-version](https://github.com/kush-aman/DSA/tree/master/0278-first-bad-version) |
 | [0441-arranging-coins](https://github.com/kush-aman/DSA/tree/master/0441-arranging-coins) |
 | [0633-sum-of-square-numbers](https://github.com/kush-aman/DSA/tree/master/0633-sum-of-square-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kush-aman/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -675,4 +676,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/kush-aman/DSA/tree/master/2413-smallest-even-multiple) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/kush-aman/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
