@@ -303,6 +303,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/kush-aman/DSA/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/kush-aman/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3842-toggle-light-bulbs](https://github.com/kush-aman/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3917-count-indices-with-opposite-parity](https://github.com/kush-aman/DSA/tree/master/3917-count-indices-with-opposite-parity) |
 | [3978-unique-middle-element](https://github.com/kush-aman/DSA/tree/master/3978-unique-middle-element) |
 ## Backtracking
 |  |
