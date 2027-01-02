@@ -371,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1460-make-two-arrays-equal-by-reversing-subarrays](https://github.com/kush-aman/DSA/tree/master/1460-make-two-arrays-equal-by-reversing-subarrays) |
 | [1496-path-crossing](https://github.com/kush-aman/DSA/tree/master/1496-path-crossing) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/kush-aman/DSA/tree/master/1624-largest-substring-between-two-equal-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kush-aman/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/kush-aman/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2154-keep-multiplying-found-values-by-two](https://github.com/kush-aman/DSA/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2295-replace-elements-in-an-array](https://github.com/kush-aman/DSA/tree/master/2295-replace-elements-in-an-array) |
@@ -414,6 +415,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1576-replace-all-s-to-avoid-consecutive-repeating-characters](https://github.com/kush-aman/DSA/tree/master/1576-replace-all-s-to-avoid-consecutive-repeating-characters) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/kush-aman/DSA/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1624-largest-substring-between-two-equal-characters](https://github.com/kush-aman/DSA/tree/master/1624-largest-substring-between-two-equal-characters) |
+| [1796-second-largest-digit-in-a-string](https://github.com/kush-aman/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/kush-aman/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1903-largest-odd-number-in-string](https://github.com/kush-aman/DSA/tree/master/1903-largest-odd-number-in-string) |
 | [1957-delete-characters-to-make-fancy-string](https://github.com/kush-aman/DSA/tree/master/1957-delete-characters-to-make-fancy-string) |
